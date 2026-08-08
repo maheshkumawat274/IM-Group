@@ -1,0 +1,6 @@
+{
+  "name": "IM Integrated Multiservices",
+  "description": "A world-class corporate portal for IM Integrated Multiservices, a multinational conglomerate operating across multiple industries and countries including logistics, travel, food processing, and corporate services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

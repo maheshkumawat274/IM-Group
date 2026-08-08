@@ -1,0 +1,407 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Outfit", "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom Corporate Color Accents */
+  --color-brand-blue-50: #f3f6fa;
+  --color-brand-blue-100: #e1e9f1;
+  --color-brand-blue-500: #4f7ba7;
+  --color-brand-blue-600: #3f668d;
+  --color-brand-blue-800: #223c56;
+  --color-brand-blue-900: #142537;
+  --color-brand-blue-950: #0a121d;
+
+  --color-brand-gold-300: #fed8a6;
+  --color-brand-gold-400: #f7941d;
+  --color-brand-gold-500: #e07a0b;
+  --color-brand-gold-600: #b35a02;
+
+  --color-brand-charcoal-50: #f8f9fa;
+  --color-brand-charcoal-100: #eef1f6;
+  --color-brand-charcoal-800: #1a202c;
+  --color-brand-charcoal-900: #11151c;
+  --color-brand-charcoal-950: #0a0c10;
+
+  --animate-spin-slow: spin-slow 25s linear infinite;
+  --animate-spin-slow-reverse: spin-slow-reverse 35s linear infinite;
+
+  @keyframes spin-slow {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  @keyframes spin-slow-reverse {
+    from { transform: rotate(360deg); }
+    to { transform: rotate(0deg); }
+  }
+}
+
+@layer utilities {
+  /* Premium Glassmorphic Styles */
+  .glass-nav {
+    background: rgba(34, 60, 86, 0.75);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .glass-card-dark {
+    background: rgba(34, 60, 86, 0.45);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(34, 60, 86, 0.06);
+  }
+  .glass-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+  .glass-input-light {
+    background: rgba(34, 60, 86, 0.02);
+    border: 1px solid rgba(34, 60, 86, 0.1);
+  }
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #fed8a6 0%, #e07a0b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .bg-gradient-corporate {
+    background: linear-gradient(180deg, #223c56 0%, #0a121d 100%);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-brand-charcoal-50);
+  color: var(--color-brand-charcoal-900);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for Luxury Theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #02070e;
+}
+::-webkit-scrollbar-thumb {
+  background: #e07a0b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f7941d;
+}
+
+/* Custom Overrides for react-phone-input-2 to match Tailwind */
+.react-tel-input {
+  font-family: var(--font-sans) !important;
+}
+
+.react-tel-input .form-control {
+  width: 100% !important;
+  font-family: var(--font-sans) !important;
+  border-radius: 8px !important;
+  font-size: 0.875rem !important; /* text-sm */
+  transition: all 0.2s ease-in-out !important;
+}
+
+.react-tel-input .flag-dropdown {
+  background-color: transparent !important;
+  border-radius: 8px 0 0 8px !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+.react-tel-input .flag-dropdown.open,
+.react-tel-input .flag-dropdown.open .selected-flag {
+  background-color: var(--color-brand-charcoal-50) !important;
+  border-radius: 8px 0 0 0 !important;
+}
+
+.react-tel-input .selected-flag {
+  border-radius: 8px 0 0 8px !important;
+  width: 48px !important;
+  padding: 0 0 0 12px !important;
+  background-color: transparent !important;
+}
+
+.react-tel-input .selected-flag:hover,
+.react-tel-input .selected-flag:focus {
+  background-color: var(--color-brand-charcoal-50) !important;
+}
+
+.react-tel-input .country-list {
+  background-color: #ffffff !important;
+  border: 1px solid var(--color-brand-charcoal-100) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+  margin-top: 6px !important;
+  z-index: 9999 !important;
+  width: 300px !important;
+  max-height: 280px !important;
+  scrollbar-width: thin !important;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.react-tel-input .country-list::-webkit-scrollbar-thumb {
+  background: var(--color-brand-charcoal-100);
+  border-radius: 3px;
+}
+
+.react-tel-input .country-list .search {
+  padding: 10px !important;
+  background-color: #ffffff !important;
+  border-bottom: 1px solid var(--color-brand-charcoal-100) !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 10 !important;
+}
+
+.react-tel-input .country-list .search-box {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 8px 12px !important;
+  font-size: 0.8125rem !important; /* text-xs */
+  border: 1px solid var(--color-brand-charcoal-100) !important;
+  border-radius: 6px !important;
+  outline: none !important;
+}
+
+.react-tel-input .country-list .search-box:focus {
+  border-color: var(--color-brand-blue-500) !important;
+}
+
+.react-tel-input .country-list .country {
+  padding: 10px 14px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.react-tel-input .country-list .country .dial-code {
+  color: #6b7280 !important; /* text-gray-500 */
+  font-size: 0.8125rem !important;
+  font-family: var(--font-mono) !important;
+}
+
+.react-tel-input .country-list .country:hover,
+.react-tel-input .country-list .country.highlight {
+  background-color: var(--color-brand-charcoal-50) !important;
+}
+
+.react-tel-input .country-list .country.active {
+  background-color: var(--color-brand-blue-50) !important;
+}
+
+.react-tel-input .country-list .country.active .dial-code {
+  color: var(--color-brand-blue-800) !important;
+  font-weight: 500 !important;
+}
+
+
+
+/* TinyMCE Content Styles – with Project Fonts & Colors */
+.blog-content {
+  font-family: var(--font-sans);
+  color: var(--color-brand-charcoal-800);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+/* Headings – using Display Font */
+.blog-content h1,
+.blog-content h2,
+.blog-content h3,
+.blog-content h4,
+.blog-content h5,
+.blog-content h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-brand-blue-900);
+}
+
+.blog-content h1 {
+  font-size: 2.25rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+.blog-content h2 {
+  font-size: 1.875rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+}
+.blog-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.blog-content h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-brand-blue-800);
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.blog-content h5 {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--color-brand-blue-800);
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.blog-content h6 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-brand-blue-800);
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Paragraphs */
+.blog-content p {
+  font-family: var(--font-sans);
+  margin-bottom: 1rem;
+  line-height: 1.8;
+}
+
+/* Links – Brand Gold */
+.blog-content a {
+  color: var(--color-brand-gold-500);
+  text-decoration: none;
+  font-weight: 500;
+}
+.blog-content a:hover {
+  text-decoration: underline;
+  color: var(--color-brand-gold-600);
+}
+
+/* Lists */
+.blog-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+.blog-content ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+.blog-content li {
+  margin-bottom: 0.25rem;
+}
+.blog-content li > ul,
+.blog-content li > ol {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+/* Blockquotes */
+.blog-content blockquote {
+  border-left: 4px solid var(--color-brand-gold-400);
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  color: var(--color-brand-charcoal-600);
+  font-style: italic;
+}
+
+/* Images */
+.blog-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin: 1rem 0;
+}
+.blog-content figure {
+  margin: 1rem 0;
+}
+.blog-content figcaption {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--color-brand-charcoal-500);
+  text-align: center;
+  margin-top: 0.25rem;
+}
+
+/* Tables */
+.blog-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+}
+.blog-content th,
+.blog-content td {
+  border: 1px solid var(--color-brand-charcoal-200);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.blog-content th {
+  background-color: var(--color-brand-charcoal-50);
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: var(--color-brand-blue-800);
+}
+
+/* Code & Pre – using Mono Font */
+.blog-content code {
+  font-family: var(--font-mono);
+  background-color: var(--color-brand-charcoal-50);
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  color: #dc2626;
+}
+.blog-content pre {
+  font-family: var(--font-mono);
+  background-color: var(--color-brand-charcoal-50);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  margin: 1rem 0;
+}
+.blog-content pre code {
+  background-color: transparent;
+  color: var(--color-brand-charcoal-800);
+  padding: 0;
+}
+
+/* Horizontal Rule */
+.blog-content hr {
+  border: none;
+  border-top: 1px solid var(--color-brand-charcoal-200);
+  margin: 2rem 0;
+}
+
+/* Alignment Classes */
+.blog-content .text-left { text-align: left; }
+.blog-content .text-center { text-align: center; }
+.blog-content .text-right { text-align: right; }
+.blog-content .text-justify { text-align: justify; }
+
+/* Responsive */
+@media (max-width: 640px) {
+  .blog-content h1 { font-size: 1.75rem; }
+  .blog-content h2 { font-size: 1.5rem; }
+  .blog-content h3 { font-size: 1.25rem; }
+  .blog-content h4 { font-size: 1.125rem; }
+  .blog-content {
+    font-size: 0.9375rem;
+  }
+}

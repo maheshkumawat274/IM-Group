@@ -1,0 +1,68 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "name": "IM Enterprise Admin",
+      "email": "admin@imintegrated.com",
+      "password": "admin123"
+    }
+  ],
+  "contacts": [],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "The Future of Integrated Facility Management in 2026",
+      "slug": "future-facility-management-2026",
+      "meta_title": "Integrated Facility Management Trends 2026 | IM Group",
+      "meta_description": "Discover the emerging trends in corporate facility management, energy-efficient building automations, and intelligent security integrations.",
+      "focus_keyword": "Facility Management",
+      "short_description": "An in-depth look at how smart automation and sustainability are transforming facility management in global workspaces.",
+      "content": "<p>Integrated Facility Management (IFM) is undergoing a major paradigm shift. As corporate spaces evolve to support hybrid working arrangements and prioritize decarbonization, real estate directors require comprehensive operations solutions. From smart IoT sensors that monitor occupancy in real time to automated HVAC control systems, discover how IM Group is pioneering smart workspaces.</p>",
+      "featured_image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800",
+      "status": "Published",
+      "created_at": "2026-07-06T10:19:34.656Z"
+    },
+    {
+      "id": 2,
+      "title": "Enhancing Smart Port Security in Southeast Asia",
+      "slug": "enhancing-smart-port-security",
+      "meta_title": "Smart Port Security Innovations | IM Multiservices",
+      "meta_description": "Learn how modern ports leverage computer vision, integrated AI logistics, and real-time operations tracking to bolster marine safety.",
+      "focus_keyword": "Port Security",
+      "short_description": "A comprehensive case study on port security integrations and terminal coordination technologies.",
+      "content": "<p>Maritime transport handles over 80% of global trade. Bolstering the physical and digital security of deep-water port systems is of paramount national importance. Modern security grids combine thermal imaging, perimeter lidar, and secure cargo verification layers. Read how IM Integrated Multiservices designs comprehensive maritime infrastructure.</p>",
+      "featured_image": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=800",
+      "status": "Published",
+      "created_at": "2026-07-01T10:19:34.656Z"
+    }
+  ],
+  "careers": [
+    {
+      "id": 1,
+      "job_title": "Senior Facility Operations Manager",
+      "department": "Facility Management",
+      "location": "Mumbai, India",
+      "employment_type": "Full Time",
+      "experience": "8-10 Years",
+      "salary": "₹18,00,000 - ₹24,0,000 P.A.",
+      "short_description": "We are seeking a high-caliber leader to oversee operations across premium tech-parks and enterprise offices.",
+      "description": "Responsible for managing standard SLA/KPI contracts, engineering maintenance, vendor management, and green building certifications.",
+      "status": "Open",
+      "created_at": "2026-07-11T10:19:34.656Z"
+    },
+    {
+      "id": 2,
+      "job_title": "Aviation Security Consultant",
+      "department": "Aviation Services",
+      "location": "Dubai, UAE",
+      "employment_type": "Contract",
+      "experience": "5+ Years",
+      "salary": "AED 12,000 - 15,000 Monthly",
+      "short_description": "Join our expert team auditing terminal operations, access protocols, and baggage inspection workflows.",
+      "description": "Must be certified in ICAO/IATA standards. Oversees regional compliance and staff training drills.",
+      "status": "Open",
+      "created_at": "2026-07-08T10:19:34.656Z"
+    }
+  ],
+  "notifications": []
+}
